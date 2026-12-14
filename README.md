@@ -5,3 +5,6 @@ Endereço oficial: https://ensinomedioieamericana.github.io/calendario-instituto
 
 ## Comunicados
 Edite data/comunicados.json (inicialmente vazio). Cada item em announcements deve ter id único e estável, title, message (texto simples), start e end (AAAA-MM-DD, inclusivos), type (info, important, urgent), frequency (once, daily, always). Use um novo ID para um novo comunicado. A frequência once exige clicar em Entendi; daily volta no próximo dia de Brasília; always reaparece em cada abertura da página. Fechar sem confirmar adia até a próxima abertura. O sino mostra comunicados vigentes e novos eventos; marcar como lida não substitui Entendi. Não publique dados pessoais.
+
+## PDF
+Baixar PDF gera localmente uma lista cronológica por mês, trimestre letivo (datas manuais até definição oficial), semestre ou ano, filtrando categorias. Eventos de vários dias aparecem uma vez, com intervalo e exclusões.
