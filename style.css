@@ -36,3 +36,14 @@
 
 /* Filtro de disciplina compacto, recolhido por padrão. */
 .subject-filter{margin-top:18px;padding-top:12px;border-top:1px solid #d6dced}.subject-filter summary{cursor:pointer;list-style:none;font-size:12px;font-weight:700;color:var(--blue);position:relative;padding:5px 19px 5px 0;overflow-wrap:anywhere}.subject-filter summary::-webkit-details-marker{display:none}.subject-filter summary:after{content:'⌄';position:absolute;right:2px;top:3px;font-size:17px}.subject-filter[open] summary:after{content:'⌃'}.subject-filter-title,.subject-filter-current{display:block}.subject-filter-current{font-size:10px;font-weight:600;color:#35663e;margin-top:5px}.subject-filter-content label{font-size:11px;margin:9px 0 5px}.subject-filter-content select{font-size:12px;padding:8px;width:100%}.subject-filter-content p{font-size:10px;line-height:1.4;margin:8px 0}.subject-filter-content button{font-size:11px;padding:6px 8px;width:100%}@media(max-width:700px){.subject-filter{margin-top:9px;padding-top:9px}.subject-filter summary{font-size:13px}.subject-filter-content select{font-size:16px}.subject-filter-content p{font-size:12px}.subject-filter-content button{width:auto}}
+
+/* Modelo 2 — provas com disciplina e série em duas linhas no celular. */
+.exam-compact-label{display:none}
+@media(max-width:700px){
+ .grid .event.exam-series,.grid .day.today .event.exam-series{display:block;width:100%;min-width:0;white-space:normal;overflow:visible;text-overflow:clip;text-align:center;padding:4px 1px;border-left:0;border-radius:4px;line-height:1.15}
+ .grid .event.exam-series .exam-full-label{display:none}
+ .grid .event.exam-series .exam-compact-label{display:flex;flex-direction:column;align-items:center;gap:2px;width:100%;min-width:0}
+ .exam-subject-label{display:block;width:100%;font-size:clamp(8px,2.4vw,11px);font-weight:750;line-height:1.16;white-space:normal;overflow-wrap:anywhere;hyphens:none}
+ .exam-grade-label{display:block;font-size:clamp(8px,2.1vw,10px);font-weight:600;line-height:1;opacity:.95;white-space:nowrap}
+ .grid .day{gap:3px}
+}
