@@ -56,3 +56,6 @@
  .exam-subject-label{font-size:clamp(8px,2.4vw,11px);line-height:1.16}
  .exam-grade-label{font-size:clamp(8px,2.1vw,10px);line-height:1}
 }
+
+/* Preenchimento da grade mensal: sem datas nem eventos de meses vizinhos. */
+.grid .day.month-padding{background:#f5f6f9;cursor:default;pointer-events:none}
