@@ -1225,7 +1225,21 @@
       "category": "recesso",
       "start": "2027-07-01",
       "end": "2027-08-01",
-      "description": "Período de férias de 01/07 a 01/08, inclusive. Retorno dos professores com Planejamento em 02/08. Retorno dos alunos em 03/08.",
+      "description": "Período de férias de 01/07 a 01/08, inclusive. Retorno das aulas para professores e alunos em 02/08. Planejamento dos professores em 07/08.",
+      "segments": [
+        "Geral"
+      ],
+      "time": "",
+      "endTime": "",
+      "location": ""
+    },
+    {
+      "id": "retorno-alunos-agosto-2027",
+      "title": "Retorno das aulas — professores e alunos",
+      "category": "evento",
+      "start": "2027-08-02",
+      "end": "2027-08-02",
+      "description": "Retorno das aulas para todos os professores e alunos após as férias.",
       "segments": [
         "Geral"
       ],
@@ -1235,29 +1249,13 @@
     },
     {
       "id": "retorno-professores-agosto-2027",
-      "title": "Retorno dos professores — Planejamento",
+      "title": "Planejamento dos professores",
       "category": "reuniao",
-      "start": "2027-08-02",
-      "end": "2027-08-02",
-      "description": "Retorno dos professores após as férias, com Planejamento.",
+      "start": "2027-08-07",
+      "end": "2027-08-07",
+      "description": "Planejamento dos professores.",
       "segments": [
         "Professores"
-      ],
-      "time": "",
-      "endTime": "",
-      "location": ""
-    },
-    {
-      "id": "retorno-alunos-agosto-2027",
-      "title": "Retorno dos alunos",
-      "category": "evento",
-      "start": "2027-08-03",
-      "end": "2027-08-03",
-      "description": "Retorno das aulas após as férias.",
-      "segments": [
-        "1EM",
-        "2EM",
-        "3EM"
       ],
       "time": "",
       "endTime": "",
