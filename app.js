@@ -22,7 +22,7 @@ function matchingEvents(query){const words=normalizeSearch(query).split(/\s+/).f
 function renderSearch(){const input=$('eventSearch');if(!input)return;const q=input.value.trim(),panel=$('searchResults'),list=$('searchList');panel.hidden=!q;$('clearSearch').hidden=!q;list.replaceChildren();if(!q){$('searchCount').textContent='';return}const matches=matchingEvents(q);$('searchCount').textContent=matches.length?(matches.length===1?'1 evento encontrado':matches.length+' eventos encontrados')+' · Todas as categorias e meses':'Nenhum evento encontrado em todo o calendário.';for(const e of matches){const b=button('',()=>{const days=eventDays(e),k=days.find(k=>k>=MIN&&k<=MAX);if(k){anchor=date(k);mode='month';selected=null;active.add(e.category);filters()}input.value='';render();details(e,k)},'search-result');const info=node('div',undefined,'search-result-info');info.append(node('strong',e.title),node('small',fmt(date(e.start),{day:'2-digit',month:'2-digit',year:'numeric'})+(e.end!==e.start?' a '+fmt(date(e.end),{day:'2-digit',month:'2-digit',year:'numeric'}):'')+' · '+cats[e.category][0]+' · '+showTime(e)));b.append(dot(e.category),info,node('span','›','search-arrow'));list.append(b)}}
 function setAllCategories(on){active=new Set(on?Object.keys(cats):[]);saveFilterPreferences();filters();render()}
 function updateFilterActions(){const all=$('selectAll'),none=$('selectNone');if(all)all.disabled=active.size===Object.keys(cats).length;if(none)none.disabled=active.size===0}
-/* Rótulos compactos das avaliações para a grade em telas pequenas. */
+/* Modelo 2 responsivo: disciplina e série em todas as telas. */
 function compactExamLabel(e){
  const match=/^prova-([123])em$/.exec(e.category);
  if(!match)return null;
@@ -32,7 +32,14 @@ function compactExamLabel(e){
  const subject=title.replace(/^Prova de\s+/i,''),names={'Filosofia / Sociologia':'Filo/Soc','História da Arte / Inglês':'Arte/Ing','Geografia':'Geo.','Matemática':'Matem.','Língua Portuguesa':'Português'};
  return {label:subject.startsWith('Itinerários')?'Itinerário':names[subject]||subject,series}
 }
-function setCalendarEventLabel(b,e){const compact=compactExamLabel(e);if(!compact)return;b.classList.add('exam-series');b.setAttribute('aria-label',e.title);const full=node('span',e.title,'exam-full-label'),mobile=node('span',undefined,'exam-compact-label');mobile.setAttribute('aria-hidden','true');mobile.append(node('span',compact.label,'exam-subject-label'),node('span',compact.series,'exam-grade-label'));b.replaceChildren(full,mobile)}
+function wideExamLabel(e,compact){
+ const title=e.title.replace(/\s*[—–-]\s*[123]EM\s*$/,'').trim();
+ if(/^Simulado\b/i.test(title))return compact.label.replace(/^Sim\./,'Simulado');
+ if(/^Provas? Substitutiva/i.test(title))return 'Substitutivas';
+ const subject=title.replace(/^Prova de\s+/i,'');
+ return subject.startsWith('Itinerários')?'Itinerários':subject;
+}
+function setCalendarEventLabel(b,e){const compact=compactExamLabel(e);if(!compact)return;b.classList.add('exam-series');b.setAttribute('aria-label',e.title);const label=node('span',undefined,'exam-compact-label'),subject=node('span',undefined,'exam-subject-label');label.setAttribute('aria-hidden','true');subject.append(node('span',compact.label,'exam-short-name'),node('span',wideExamLabel(e,compact),'exam-wide-name'));label.append(subject,node('span',compact.series,'exam-grade-label'));b.replaceChildren(label)}
 
 function render(){const today=todayKey(),ws=weekStart(date(today)),we=plus(ws,6),m=monthStart(anchor),start=mode==='month'?weekStart(m):weekStart(anchor),count=mode==='month'?Math.ceil((m.getDay()+new Date(m.getFullYear(),m.getMonth()+1,0).getDate())/7)*7:7,end=plus(start,count-1);const monthLabel=fmt(m,{month:'long',year:'numeric'}).replace(' de ',' ');$('period').textContent=mode==='month'?monthLabel:fmt(start,{day:'numeric',month:'short'})+' – '+fmt(end,{day:'numeric',month:'short',year:'numeric'});$('month').setAttribute('aria-pressed',mode==='month');$('week').setAttribute('aria-pressed',mode==='week');$('grid').classList.toggle('weekly',mode==='week');$('prev').disabled=!canMove(-1);$('next').disabled=!canMove(1);$('grid').replaceChildren();
 $('miniTitle').textContent=monthLabel;const mini=$('mini');mini.replaceChildren();for(let x of ['D','S','T','Q','Q','S','S'])mini.append(node('span',x));for(let i=0;i<m.getDay();i++)mini.append(node('span',''));for(let i=1;i<=new Date(m.getFullYear(),m.getMonth()+1,0).getDate();i++){let d=new Date(m.getFullYear(),m.getMonth(),i,12);let b=button(i,()=>{anchor=d;render()},key(d)===today?'mini-today':'');mini.append(b)}
