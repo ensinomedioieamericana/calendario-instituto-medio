@@ -1,3 +1,14 @@
 {
-  "announcements": []
+  "announcements": [
+    {
+      "id": "provas-1tri-2027",
+      "title": "Calendário de Provas do 1º Trimestre disponível!",
+      "message": "Consulte as provas oficiais, simulados ENEM Bernoulli e substitutivas das três séries. Use os filtros por série e a pesquisa. Professores podem ativar lembretes de envio nas provas oficiais.",
+      "start": "2026-12-15",
+      "end": "2027-05-14",
+      "type": "info",
+      "frequency": "once",
+      "popup": false
+    }
+  ]
 }

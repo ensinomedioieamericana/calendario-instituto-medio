@@ -8,3 +8,7 @@ Edite data/comunicados.json (inicialmente vazio). Cada item em announcements dev
 
 ## PDF
 Baixar PDF gera localmente uma lista cronológica por mês, semestre ou ano (opção trimestral temporariamente indisponível até definição das datas oficiais), filtrando categorias. Eventos de vários dias aparecem uma vez, com intervalo e exclusões.
+
+
+## Provas oficiais
+Categorias prova-1em, prova-2em e prova-3em incluem provas, simulados e substitutivas. examReminder:true habilita lembrete pessoal de provas oficiais: 11 dias antes, prazo 10 dias antes, dias corridos. O lembrete termina após a prova ou ao marcar envio/cancelar. Exportação .ics com alerta às 8h de Brasília. notificationBatch suprime notificações individuais de uma publicação em lote; comunicado popup:false aparece somente no sino. Eventos avulsos sem notificationBatch mantêm notificações automáticas.
