@@ -1220,6 +1220,50 @@
       ]
     },
     {
+      "id": "ferias-julho-2027",
+      "title": "Férias",
+      "category": "recesso",
+      "start": "2027-07-01",
+      "end": "2027-08-01",
+      "description": "Período de férias de 01/07 a 01/08, inclusive. Retorno dos professores com Planejamento em 02/08. Retorno dos alunos em 03/08.",
+      "segments": [
+        "Geral"
+      ],
+      "time": "",
+      "endTime": "",
+      "location": ""
+    },
+    {
+      "id": "retorno-professores-agosto-2027",
+      "title": "Retorno dos professores — Planejamento",
+      "category": "reuniao",
+      "start": "2027-08-02",
+      "end": "2027-08-02",
+      "description": "Retorno dos professores após as férias, com Planejamento.",
+      "segments": [
+        "Professores"
+      ],
+      "time": "",
+      "endTime": "",
+      "location": ""
+    },
+    {
+      "id": "retorno-alunos-agosto-2027",
+      "title": "Retorno dos alunos",
+      "category": "evento",
+      "start": "2027-08-03",
+      "end": "2027-08-03",
+      "description": "Retorno das aulas após as férias.",
+      "segments": [
+        "1EM",
+        "2EM",
+        "3EM"
+      ],
+      "time": "",
+      "endTime": "",
+      "location": ""
+    },
+    {
       "id": "recesso-2027-09-06",
       "title": "Recesso",
       "category": "feriado",
