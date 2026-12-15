@@ -258,7 +258,10 @@
         "1ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "Filosofia / Sociologia"
+      ]
     },
     {
       "id": "2027-1tri-oficial-2em-2027-02-17",
@@ -274,7 +277,10 @@
         "2ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "História"
+      ]
     },
     {
       "id": "2027-1tri-oficial-3em-2027-02-18",
@@ -290,7 +296,10 @@
         "3ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "Geografia"
+      ]
     },
     {
       "id": "2027-1tri-simulado-3em-2027-02-20",
@@ -305,7 +314,8 @@
       "segments": [
         "3ª série do Ensino Médio"
       ],
-      "notificationBatch": "provas-1tri-2027"
+      "notificationBatch": "provas-1tri-2027",
+      "subjects": []
     },
     {
       "id": "2027-1tri-oficial-1em-2027-02-23",
@@ -321,7 +331,10 @@
         "1ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "Matemática"
+      ]
     },
     {
       "id": "2027-1tri-oficial-2em-2027-02-24",
@@ -337,7 +350,10 @@
         "2ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "Física"
+      ]
     },
     {
       "id": "2027-1tri-oficial-3em-2027-02-25",
@@ -353,7 +369,10 @@
         "3ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "Química"
+      ]
     },
     {
       "id": "2027-1tri-simulado-3em-2027-02-27",
@@ -368,7 +387,8 @@
       "segments": [
         "3ª série do Ensino Médio"
       ],
-      "notificationBatch": "provas-1tri-2027"
+      "notificationBatch": "provas-1tri-2027",
+      "subjects": []
     },
     {
       "id": "2027-1tri-oficial-1em-2027-03-02",
@@ -384,7 +404,10 @@
         "1ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "Geografia"
+      ]
     },
     {
       "id": "2027-1tri-oficial-2em-2027-03-03",
@@ -400,7 +423,11 @@
         "2ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "História da Arte",
+        "Inglês"
+      ]
     },
     {
       "id": "2027-1tri-oficial-2em-2027-03-04",
@@ -416,7 +443,12 @@
         "2ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "Itinerários Formativos",
+        "Fenômenos Físicos",
+        "Territórios"
+      ]
     },
     {
       "id": "2027-1tri-oficial-3em-2027-03-04",
@@ -432,7 +464,10 @@
         "3ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "Filosofia / Sociologia"
+      ]
     },
     {
       "id": "2027-1tri-simulado-3em-2027-03-06",
@@ -447,7 +482,8 @@
       "segments": [
         "3ª série do Ensino Médio"
       ],
-      "notificationBatch": "provas-1tri-2027"
+      "notificationBatch": "provas-1tri-2027",
+      "subjects": []
     },
     {
       "id": "2027-1tri-simulado-1em-2027-03-06",
@@ -462,7 +498,8 @@
       "segments": [
         "1ª série do Ensino Médio"
       ],
-      "notificationBatch": "provas-1tri-2027"
+      "notificationBatch": "provas-1tri-2027",
+      "subjects": []
     },
     {
       "id": "2027-1tri-simulado-2em-2027-03-06",
@@ -477,7 +514,8 @@
       "segments": [
         "2ª série do Ensino Médio"
       ],
-      "notificationBatch": "provas-1tri-2027"
+      "notificationBatch": "provas-1tri-2027",
+      "subjects": []
     },
     {
       "id": "2027-1tri-oficial-1em-2027-03-09",
@@ -493,7 +531,10 @@
         "1ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "Química"
+      ]
     },
     {
       "id": "2027-1tri-oficial-2em-2027-03-10",
@@ -509,7 +550,10 @@
         "2ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "Biologia"
+      ]
     },
     {
       "id": "2027-1tri-oficial-3em-2027-03-11",
@@ -525,7 +569,10 @@
         "3ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "Língua Portuguesa"
+      ]
     },
     {
       "id": "2027-1tri-simulado-3em-2027-03-13",
@@ -540,7 +587,8 @@
       "segments": [
         "3ª série do Ensino Médio"
       ],
-      "notificationBatch": "provas-1tri-2027"
+      "notificationBatch": "provas-1tri-2027",
+      "subjects": []
     },
     {
       "id": "2027-1tri-simulado-1em-2027-03-13",
@@ -555,7 +603,8 @@
       "segments": [
         "1ª série do Ensino Médio"
       ],
-      "notificationBatch": "provas-1tri-2027"
+      "notificationBatch": "provas-1tri-2027",
+      "subjects": []
     },
     {
       "id": "2027-1tri-simulado-2em-2027-03-13",
@@ -570,7 +619,8 @@
       "segments": [
         "2ª série do Ensino Médio"
       ],
-      "notificationBatch": "provas-1tri-2027"
+      "notificationBatch": "provas-1tri-2027",
+      "subjects": []
     },
     {
       "id": "2027-1tri-oficial-1em-2027-03-16",
@@ -586,7 +636,10 @@
         "1ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "História"
+      ]
     },
     {
       "id": "2027-1tri-oficial-2em-2027-03-17",
@@ -602,7 +655,10 @@
         "2ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "Língua Portuguesa"
+      ]
     },
     {
       "id": "2027-1tri-oficial-2em-2027-03-18",
@@ -618,7 +674,12 @@
         "2ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "Itinerários Formativos",
+        "Fenômenos Químicos",
+        "Narrativas Históricas"
+      ]
     },
     {
       "id": "2027-1tri-oficial-3em-2027-03-18",
@@ -634,7 +695,10 @@
         "3ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "Matemática"
+      ]
     },
     {
       "id": "2027-1tri-substitutiva-1em-2027-03-22",
@@ -649,7 +713,13 @@
       "segments": [
         "1ª série do Ensino Médio"
       ],
-      "notificationBatch": "provas-1tri-2027"
+      "notificationBatch": "provas-1tri-2027",
+      "subjects": [
+        "Filosofia / Sociologia",
+        "Matemática",
+        "Geografia",
+        "Química"
+      ]
     },
     {
       "id": "2027-1tri-substitutiva-2em-2027-03-22",
@@ -664,7 +734,14 @@
       "segments": [
         "2ª série do Ensino Médio"
       ],
-      "notificationBatch": "provas-1tri-2027"
+      "notificationBatch": "provas-1tri-2027",
+      "subjects": [
+        "História",
+        "Física",
+        "História da Arte",
+        "Inglês",
+        "Biologia"
+      ]
     },
     {
       "id": "2027-1tri-substitutiva-3em-2027-03-22",
@@ -679,7 +756,13 @@
       "segments": [
         "3ª série do Ensino Médio"
       ],
-      "notificationBatch": "provas-1tri-2027"
+      "notificationBatch": "provas-1tri-2027",
+      "subjects": [
+        "Geografia",
+        "Química",
+        "Filosofia / Sociologia",
+        "Língua Portuguesa"
+      ]
     },
     {
       "id": "2027-1tri-oficial-1em-2027-03-23",
@@ -695,7 +778,10 @@
         "1ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "Física"
+      ]
     },
     {
       "id": "2027-1tri-oficial-2em-2027-03-24",
@@ -711,7 +797,10 @@
         "2ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "Matemática"
+      ]
     },
     {
       "id": "2027-1tri-oficial-3em-2027-03-25",
@@ -727,7 +816,11 @@
         "3ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "História da Arte",
+        "Inglês"
+      ]
     },
     {
       "id": "feriado-2027-03-26",
@@ -771,7 +864,10 @@
         "1ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "Língua Portuguesa"
+      ]
     },
     {
       "id": "2027-1tri-oficial-2em-2027-03-31",
@@ -787,7 +883,10 @@
         "2ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "Filosofia / Sociologia"
+      ]
     },
     {
       "id": "2027-1tri-oficial-2em-2027-04-01",
@@ -803,7 +902,13 @@
         "2ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "Itinerários Formativos",
+        "Mais Matemática",
+        "Vida em Análise",
+        "Sustentabilidade"
+      ]
     },
     {
       "id": "2027-1tri-oficial-3em-2027-04-01",
@@ -819,7 +924,10 @@
         "3ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "Biologia"
+      ]
     },
     {
       "id": "2027-1tri-oficial-1em-2027-04-06",
@@ -835,7 +943,11 @@
         "1ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "História da Arte",
+        "Inglês"
+      ]
     },
     {
       "id": "2027-1tri-oficial-2em-2027-04-07",
@@ -851,7 +963,10 @@
         "2ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "Química"
+      ]
     },
     {
       "id": "2027-1tri-oficial-3em-2027-04-08",
@@ -867,7 +982,10 @@
         "3ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "Física"
+      ]
     },
     {
       "id": "2027-1tri-oficial-1em-2027-04-13",
@@ -883,7 +1001,10 @@
         "1ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "Biologia"
+      ]
     },
     {
       "id": "2027-1tri-oficial-2em-2027-04-14",
@@ -899,7 +1020,10 @@
         "2ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "Geografia"
+      ]
     },
     {
       "id": "2027-1tri-oficial-3em-2027-04-15",
@@ -915,7 +1039,10 @@
         "3ª série do Ensino Médio"
       ],
       "notificationBatch": "provas-1tri-2027",
-      "examReminder": true
+      "examReminder": true,
+      "subjects": [
+        "História"
+      ]
     },
     {
       "id": "2027-1tri-substitutiva-1em-2027-04-19",
@@ -930,7 +1057,15 @@
       "segments": [
         "1ª série do Ensino Médio"
       ],
-      "notificationBatch": "provas-1tri-2027"
+      "notificationBatch": "provas-1tri-2027",
+      "subjects": [
+        "História",
+        "Física",
+        "Língua Portuguesa",
+        "História da Arte",
+        "Inglês",
+        "Biologia"
+      ]
     },
     {
       "id": "2027-1tri-substitutiva-2em-2027-04-19",
@@ -945,7 +1080,14 @@
       "segments": [
         "2ª série do Ensino Médio"
       ],
-      "notificationBatch": "provas-1tri-2027"
+      "notificationBatch": "provas-1tri-2027",
+      "subjects": [
+        "Língua Portuguesa",
+        "Matemática",
+        "Filosofia / Sociologia",
+        "Química",
+        "Geografia"
+      ]
     },
     {
       "id": "2027-1tri-substitutiva-3em-2027-04-19",
@@ -960,7 +1102,15 @@
       "segments": [
         "3ª série do Ensino Médio"
       ],
-      "notificationBatch": "provas-1tri-2027"
+      "notificationBatch": "provas-1tri-2027",
+      "subjects": [
+        "Matemática",
+        "História da Arte",
+        "Inglês",
+        "Biologia",
+        "Física",
+        "História"
+      ]
     },
     {
       "id": "feriado-2027-04-21",

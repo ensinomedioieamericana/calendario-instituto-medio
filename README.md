@@ -12,3 +12,7 @@ Baixar PDF gera localmente uma lista cronológica por mês, semestre ou ano (op�
 
 ## Provas oficiais
 Categorias prova-1em, prova-2em e prova-3em incluem provas, simulados e substitutivas. examReminder:true habilita lembrete pessoal de provas oficiais: 11 dias antes, prazo 10 dias antes, dias corridos. O lembrete termina após a prova ou ao marcar envio/cancelar. Exportação .ics com alerta às 8h de Brasília. notificationBatch suprime notificações individuais de uma publicação em lote; comunicado popup:false aparece somente no sino. Eventos avulsos sem notificationBatch mantêm notificações automáticas.
+
+
+## Filtros por disciplina
+Use subjects (lista de nomes exatos das disciplinas) em provas e substitutivas; os simulados não têm disciplina individual. O seletor recolhível cruza disciplina com as categorias escolhidas e limita a agenda e o PDF. A busca textual continua global. As preferências são locais por dispositivo. A opção Todas as categorias no PDF ignora somente a seleção de categorias, mantendo o filtro de disciplina.
