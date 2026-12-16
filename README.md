@@ -16,3 +16,6 @@ Categorias prova-1em, prova-2em e prova-3em incluem provas, simulados e substitu
 
 ## Filtros por disciplina
 Use subjects (lista de nomes exatos das disciplinas) em provas e substitutivas; os simulados não têm disciplina individual. O seletor recolhível cruza disciplina com as categorias escolhidas e limita a agenda e o PDF. A busca textual continua global. As preferências são locais por dispositivo. A opção Todas as categorias no PDF ignora somente a seleção de categorias, mantendo o filtro de disciplina.
+
+## Ordem das notificações
+Ao publicar um novo evento avulso ou comunicado, inclua `publishedAt` com data e hora de publicação em ISO 8601 UTC (ex.: `2026-12-15T19:42:11Z`). Ao atualizar o conteúdo ou datas de um aviso, atualize também esse campo; mantenha o ID para preservar o estado de leitura. O sino ordena eventos e comunicados pela publicação mais recente, não pela data do compromisso. Itens sem esse campo ficam no fim (comunicados antigos usam a data inicial como alternativa). Lembretes de envio pendentes continuam em destaque no topo, por prazo.

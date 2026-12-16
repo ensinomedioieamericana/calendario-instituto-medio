@@ -1231,7 +1231,8 @@
       ],
       "time": "",
       "endTime": "",
-      "location": ""
+      "location": "",
+      "publishedAt": "2026-12-15T19:42:11Z"
     },
     {
       "id": "retorno-alunos-agosto-2027",
@@ -1245,7 +1246,8 @@
       ],
       "time": "",
       "endTime": "",
-      "location": ""
+      "location": "",
+      "publishedAt": "2026-12-15T19:42:11Z"
     },
     {
       "id": "retorno-professores-agosto-2027",
@@ -1259,7 +1261,8 @@
       ],
       "time": "",
       "endTime": "",
-      "location": ""
+      "location": "",
+      "publishedAt": "2026-12-15T19:42:11Z"
     },
     {
       "id": "recesso-2027-09-06",
