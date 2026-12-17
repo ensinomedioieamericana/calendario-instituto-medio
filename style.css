@@ -65,3 +65,15 @@
 .grid .day.past .event.exam-series.extra-application{color:#777c89}
 .grid .event.extra-application .exam-subject-label{hyphens:auto}
 .grid .event.extra-application .exam-grade-label{white-space:normal;overflow-wrap:normal;word-break:normal;text-wrap:balance}
+
+/* Eventos da semana: destaque discreto por situação, sem alterar a cor da categoria. */
+#agendaList .agenda-item .agenda-info{min-width:0;overflow-wrap:anywhere}
+#agendaList .agenda-item.agenda-done{background:#edf8f0;box-shadow:inset 3px 0 #28844e}
+#agendaList .agenda-item.agenda-done:hover{background:#e0f3e6}
+#agendaList .agenda-done .daybox,#agendaList .agenda-done .daybox small{color:#176238}
+#agendaList .agenda-item.agenda-today{background:#edf3ff;box-shadow:inset 3px 0 #204b99}
+#agendaList .agenda-item.agenda-today:hover{background:#e0eaff}
+#agendaList .agenda-today .daybox,#agendaList .agenda-today .daybox small{color:#204b99}
+#agendaList .agenda-status{display:table;margin:5px auto 0;padding:3px 5px;border-radius:4px;font-size:9px;line-height:1;font-weight:800;white-space:nowrap}
+#agendaList .agenda-today .agenda-status{background:#204b99;color:white;letter-spacing:.045em}
+#agendaList .agenda-done .agenda-status{background:#d2eddb;color:#176238;font-size:12px;padding:2px 5px}
