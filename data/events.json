@@ -1049,6 +1049,22 @@
       ]
     },
     {
+      "id": "sub-simulado-enem-bernoulli-3em-2027-04-16",
+      "title": "Sub Simulado ENEM Bernoulli — 3EM",
+      "category": "simulado",
+      "start": "2027-04-16",
+      "end": "2027-04-16",
+      "time": "14:30",
+      "endTime": "19:30",
+      "location": "",
+      "description": "",
+      "segments": [
+        "3EM"
+      ],
+      "subjects": [],
+      "publishedAt": "2026-12-17T17:34:07.743Z"
+    },
+    {
       "id": "2027-1tri-substitutiva-2027-04-19",
       "title": "Provas Substitutivas",
       "category": "simulado",
@@ -1079,6 +1095,22 @@
       ]
     },
     {
+      "id": "sub-simulado-enem-bernoulli-1em-2027-04-20",
+      "title": "Sub Simulado ENEM Bernoulli — 1EM",
+      "category": "simulado",
+      "start": "2027-04-20",
+      "end": "2027-04-20",
+      "time": "14:30",
+      "endTime": "19:30",
+      "location": "",
+      "description": "",
+      "segments": [
+        "1EM"
+      ],
+      "subjects": [],
+      "publishedAt": "2026-12-17T17:34:07.743Z"
+    },
+    {
       "id": "feriado-2027-04-21",
       "title": "Tiradentes",
       "category": "feriado",
@@ -1091,6 +1123,22 @@
       "segments": [
         "Geral"
       ]
+    },
+    {
+      "id": "sub-simulado-enem-bernoulli-2em-2027-04-22",
+      "title": "Sub Simulado ENEM Bernoulli — 2EM",
+      "category": "simulado",
+      "start": "2027-04-22",
+      "end": "2027-04-22",
+      "time": "14:30",
+      "endTime": "19:30",
+      "location": "",
+      "description": "",
+      "segments": [
+        "2EM"
+      ],
+      "subjects": [],
+      "publishedAt": "2026-12-17T17:34:07.743Z"
     },
     {
       "id": "recuperacao-1tri-2027",
