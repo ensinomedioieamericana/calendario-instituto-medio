@@ -1057,7 +1057,7 @@
       "time": "14:30",
       "endTime": "16:10",
       "location": "",
-      "description": "1º Trimestre de 2027 — 2ª sessão.\n\n1EM: História, Física, Língua Portuguesa, História da Arte / Inglês e Biologia.\n\n2EM: Língua Portuguesa, Matemática, Filosofia / Sociologia, Química e Geografia.\n\n3EM: Matemática, História da Arte / Inglês, Biologia, Física e História.",
+      "description": "1º Trimestre de 2027 — 2ª sessão.\n\n1EM: História, Física, Língua Portuguesa, História da Arte / Inglês e Biologia.\n\n2EM: Língua Portuguesa, Matemática, Filosofia / Sociologia, Química, Geografia e Itinerários.\n\n3EM: Matemática, História da Arte / Inglês, Biologia, Física e História.",
       "segments": [
         "1EM",
         "2EM",
@@ -1074,7 +1074,8 @@
         "Matemática",
         "Filosofia / Sociologia",
         "Química",
-        "Geografia"
+        "Geografia",
+        "Itinerários Formativos"
       ]
     },
     {
