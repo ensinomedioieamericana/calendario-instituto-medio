@@ -24,18 +24,19 @@ function setAllCategories(on){active=new Set(on?Object.keys(cats):[]);saveFilter
 function updateFilterActions(){const all=$('selectAll'),none=$('selectNone');if(all)all.disabled=active.size===Object.keys(cats).length;if(none)none.disabled=active.size===0}
 /* Modelo 2 responsivo: disciplina e série em todas as telas. */
 function compactExamLabel(e){
+ if(e.category==='simulado'&&/^Simulado\b.*\bExtra\b/i.test(e.title)){const p=e.title.match(/\bP[12]\b/i);return {label:'Sim. Extra'+(p?' '+p[0].toUpperCase():''),series:e.segments.join(' ')}}
  if(e.category==='simulado'&&/^Sub Simulado\b/i.test(e.title))return {label:'Sub Simulado',series:e.segments.join(' ')};
  if(e.category==='simulado'&&/^Provas? Substitutiva/i.test(e.title))return {label:'Provas Substitutivas',series:e.segments.join(' ')};
  const match=/^prova-([123])em$/.exec(e.category);
  if(!match)return null;
  const series=match[1]+'EM',title=e.title.replace(/\s*[—–-]\s*[123]EM\s*$/,'').trim();
- if(/^Simulado\b/i.test(title)){const p=title.match(/\bP[12]\b/i),edition=title.match(/Bernoulli\s+([01])\s*-/i);return {label:'Sim. '+(edition?edition[1]+' ':'')+(p?p[0].toUpperCase():''),series}}
+ if(/^Simulado\b/i.test(title)){const p=title.match(/\bP[12]\b/i),edition=title.match(/Bernoulli\s+(\d+)\s*-/i);return {label:'Sim. '+(edition?edition[1]+' ':'')+(p?p[0].toUpperCase():''),series}}
  if(/^Provas? Substitutiva/i.test(title)){return {label:'Sub',series}}
  const subject=title.replace(/^Prova de\s+/i,''),names={'Filosofia / Sociologia':'Filo/Soc','História da Arte / Inglês':'Arte/Ing','Geografia':'Geo.','Matemática':'Matem.','Língua Portuguesa':'Português'};
  return {label:subject.startsWith('Itinerários')?'Itinerário':names[subject]||subject,series}
 }
 function wideExamLabel(e,compact){
- if(e.category==='simulado')return /^Sub Simulado\b/i.test(e.title)?e.title.replace(/\s*[—–-]\s*[123]EM\s*$/,'').trim():compact.label;
+ if(e.category==='simulado')return /^Sub Simulado\b/i.test(e.title)?e.title.replace(/\s*[—–-]\s*[123]EM\s*$/,'').trim():compact.label.replace(/^Sim\./,'Simulado');
  const title=e.title.replace(/\s*[—–-]\s*[123]EM\s*$/,'').trim();
  if(/^Simulado\b/i.test(title))return compact.label.replace(/^Sim\./,'Simulado');
  if(/^Provas? Substitutiva/i.test(title))return 'Substitutivas';

@@ -10,6 +10,17 @@
       "frequency": "once",
       "popup": false,
       "publishedAt": "2026-12-15T18:46:20Z"
+    },
+    {
+      "id": "provas-2tri-2027",
+      "title": "Calendário de Provas do 2º Trimestre disponível!",
+      "message": "Consulte as provas oficiais, simulados ENEM Bernoulli, simulados extras e substitutivas das três séries. Use os filtros por série, disciplina e Aplicações extras. Professores podem ativar lembretes de envio nas provas oficiais.",
+      "start": "2026-12-17",
+      "end": "2027-09-17",
+      "type": "info",
+      "frequency": "once",
+      "popup": false,
+      "publishedAt": "2026-12-17T18:39:17.703Z"
     }
   ]
 }

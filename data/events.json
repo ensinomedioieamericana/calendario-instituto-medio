@@ -1206,6 +1206,400 @@
       "notificationBatch": "provas-1tri-2027"
     },
     {
+      "id": "2027-2tri-simulado-1em-2027-05-15",
+      "title": "Simulado ENEM Bernoulli P1 — 1EM",
+      "category": "prova-1em",
+      "start": "2027-05-15",
+      "end": "2027-05-15",
+      "time": "13:00",
+      "endTime": "18:30",
+      "location": "",
+      "description": "Simulado ENEM Bernoulli P1 — 2º Trimestre de 2027.",
+      "segments": [
+        "1ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": []
+    },
+    {
+      "id": "2027-2tri-simulado-2em-2027-05-15",
+      "title": "Simulado ENEM Bernoulli P1 — 2EM",
+      "category": "prova-2em",
+      "start": "2027-05-15",
+      "end": "2027-05-15",
+      "time": "13:00",
+      "endTime": "18:30",
+      "location": "",
+      "description": "Simulado ENEM Bernoulli P1 — 2º Trimestre de 2027.",
+      "segments": [
+        "2ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": []
+    },
+    {
+      "id": "2027-2tri-simulado-3em-2027-05-15",
+      "title": "Simulado ENEM Bernoulli 4 - P1 — 3EM",
+      "category": "prova-3em",
+      "start": "2027-05-15",
+      "end": "2027-05-15",
+      "time": "13:00",
+      "endTime": "18:30",
+      "location": "",
+      "description": "Simulado ENEM Bernoulli 4 - P1 — 2º Trimestre de 2027.",
+      "segments": [
+        "3ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": []
+    },
+    {
+      "id": "2027-2tri-oficial-1em-2027-05-18",
+      "title": "Prova de Filosofia / Sociologia — 1EM",
+      "category": "prova-1em",
+      "start": "2027-05-18",
+      "end": "2027-05-18",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "1ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Filosofia / Sociologia"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-oficial-2em-2027-05-19",
+      "title": "Prova de História — 2EM",
+      "category": "prova-2em",
+      "start": "2027-05-19",
+      "end": "2027-05-19",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "2ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "História"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-oficial-3em-2027-05-20",
+      "title": "Prova de Geografia — 3EM",
+      "category": "prova-3em",
+      "start": "2027-05-20",
+      "end": "2027-05-20",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "3ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Geografia"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-simulado-1em-2027-05-22",
+      "title": "Simulado ENEM Bernoulli P2 — 1EM",
+      "category": "prova-1em",
+      "start": "2027-05-22",
+      "end": "2027-05-22",
+      "time": "13:00",
+      "endTime": "18:00",
+      "location": "",
+      "description": "Simulado ENEM Bernoulli P2 — 2º Trimestre de 2027.",
+      "segments": [
+        "1ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": []
+    },
+    {
+      "id": "2027-2tri-simulado-2em-2027-05-22",
+      "title": "Simulado ENEM Bernoulli P2 — 2EM",
+      "category": "prova-2em",
+      "start": "2027-05-22",
+      "end": "2027-05-22",
+      "time": "13:00",
+      "endTime": "18:00",
+      "location": "",
+      "description": "Simulado ENEM Bernoulli P2 — 2º Trimestre de 2027.",
+      "segments": [
+        "2ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": []
+    },
+    {
+      "id": "2027-2tri-simulado-3em-2027-05-22",
+      "title": "Simulado ENEM Bernoulli 4 - P2 — 3EM",
+      "category": "prova-3em",
+      "start": "2027-05-22",
+      "end": "2027-05-22",
+      "time": "13:00",
+      "endTime": "18:00",
+      "location": "",
+      "description": "Simulado ENEM Bernoulli 4 - P2 — 2º Trimestre de 2027.",
+      "segments": [
+        "3ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": []
+    },
+    {
+      "id": "2027-2tri-oficial-1em-2027-05-25",
+      "title": "Prova de Matemática — 1EM",
+      "category": "prova-1em",
+      "start": "2027-05-25",
+      "end": "2027-05-25",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "1ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Matemática"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-oficial-2em-2027-05-26",
+      "title": "Prova de Física — 2EM",
+      "category": "prova-2em",
+      "start": "2027-05-26",
+      "end": "2027-05-26",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "2ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Física"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-oficial-3em-2027-05-27",
+      "title": "Prova de Química — 3EM",
+      "category": "prova-3em",
+      "start": "2027-05-27",
+      "end": "2027-05-27",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "3ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Química"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-oficial-1em-2027-06-01",
+      "title": "Prova de Geografia — 1EM",
+      "category": "prova-1em",
+      "start": "2027-06-01",
+      "end": "2027-06-01",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "1ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Geografia"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-oficial-2em-2027-06-02",
+      "title": "Prova de História da Arte / Inglês — 2EM",
+      "category": "prova-2em",
+      "start": "2027-06-02",
+      "end": "2027-06-02",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "2ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "História da Arte",
+        "Inglês"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-oficial-2em-2027-06-03",
+      "title": "Prova de Itinerários — Fenômenos Físicos / Territórios — 2EM",
+      "category": "prova-2em",
+      "start": "2027-06-03",
+      "end": "2027-06-03",
+      "time": "11:50",
+      "endTime": "13:30",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027\nExatas: Fen. Físicos\nHuman.: Territórios",
+      "segments": [
+        "2ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Itinerários Formativos",
+        "Fenômenos Físicos",
+        "Territórios"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-oficial-3em-2027-06-03",
+      "title": "Prova de Filosofia / Sociologia — 3EM",
+      "category": "prova-3em",
+      "start": "2027-06-03",
+      "end": "2027-06-03",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "3ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Filosofia / Sociologia"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-oficial-1em-2027-06-08",
+      "title": "Prova de Química — 1EM",
+      "category": "prova-1em",
+      "start": "2027-06-08",
+      "end": "2027-06-08",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "1ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Química"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-oficial-2em-2027-06-09",
+      "title": "Prova de Biologia — 2EM",
+      "category": "prova-2em",
+      "start": "2027-06-09",
+      "end": "2027-06-09",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "2ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Biologia"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-oficial-3em-2027-06-10",
+      "title": "Prova de Língua Portuguesa — 3EM",
+      "category": "prova-3em",
+      "start": "2027-06-10",
+      "end": "2027-06-10",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "3ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Língua Portuguesa"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-simulado-extra-3em-2027-06-12",
+      "title": "Simulado ENEM Bernoulli Extra - P1 — 3EM",
+      "category": "simulado",
+      "start": "2027-06-12",
+      "end": "2027-06-12",
+      "time": "13:00",
+      "endTime": "18:30",
+      "location": "",
+      "description": "Simulado ENEM Bernoulli Extra - P1 — 2º Trimestre de 2027.",
+      "segments": [
+        "3EM"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": []
+    },
+    {
+      "id": "2027-2tri-sub-simulado-1em-2027-06-12",
+      "title": "Sub Simulado ENEM Bernoulli — 1EM",
+      "category": "simulado",
+      "start": "2027-06-12",
+      "end": "2027-06-12",
+      "time": "13:00",
+      "endTime": "18:30",
+      "location": "",
+      "description": "2º Trimestre de 2027.\n\nValor do simulado substitutivo: R$ 150,00. Limite de 2 provas e 1 Simulado Sub sem justificativa.",
+      "segments": [
+        "1EM"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": []
+    },
+    {
+      "id": "2027-2tri-sub-simulado-2em-2027-06-12",
+      "title": "Sub Simulado ENEM Bernoulli — 2EM",
+      "category": "simulado",
+      "start": "2027-06-12",
+      "end": "2027-06-12",
+      "time": "13:00",
+      "endTime": "18:30",
+      "location": "",
+      "description": "2º Trimestre de 2027.\n\nValor do simulado substitutivo: R$ 150,00. Limite de 2 provas e 1 Simulado Sub sem justificativa.",
+      "segments": [
+        "2EM"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": []
+    },
+    {
       "id": "aniversario-americana-2027",
       "title": "Aniversário de Americana",
       "category": "feriado",
@@ -1220,6 +1614,158 @@
       ]
     },
     {
+      "id": "2027-2tri-oficial-1em-2027-06-15",
+      "title": "Prova de História — 1EM",
+      "category": "prova-1em",
+      "start": "2027-06-15",
+      "end": "2027-06-15",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "1ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "História"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-oficial-2em-2027-06-16",
+      "title": "Prova de Língua Portuguesa — 2EM",
+      "category": "prova-2em",
+      "start": "2027-06-16",
+      "end": "2027-06-16",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "2ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Língua Portuguesa"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-oficial-2em-2027-06-17",
+      "title": "Prova de Itinerários — Fenômenos Químicos / Narrativas Históricas — 2EM",
+      "category": "prova-2em",
+      "start": "2027-06-17",
+      "end": "2027-06-17",
+      "time": "11:50",
+      "endTime": "13:30",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027\nExatas: Fen. Químicos\nHuman.: Narrat. Históricas",
+      "segments": [
+        "2ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Itinerários Formativos",
+        "Fenômenos Químicos",
+        "Narrativas Históricas"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-oficial-3em-2027-06-17",
+      "title": "Prova de Matemática — 3EM",
+      "category": "prova-3em",
+      "start": "2027-06-17",
+      "end": "2027-06-17",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "3ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Matemática"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-simulado-extra-3em-2027-06-19",
+      "title": "Simulado ENEM Bernoulli Extra - P2 — 3EM",
+      "category": "simulado",
+      "start": "2027-06-19",
+      "end": "2027-06-19",
+      "time": "13:00",
+      "endTime": "18:00",
+      "location": "",
+      "description": "Simulado ENEM Bernoulli Extra - P2 — 2º Trimestre de 2027.",
+      "segments": [
+        "3EM"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": []
+    },
+    {
+      "id": "2027-2tri-oficial-1em-2027-06-22",
+      "title": "Prova de Física — 1EM",
+      "category": "prova-1em",
+      "start": "2027-06-22",
+      "end": "2027-06-22",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "1ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Física"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-oficial-2em-2027-06-23",
+      "title": "Prova de Matemática — 2EM",
+      "category": "prova-2em",
+      "start": "2027-06-23",
+      "end": "2027-06-23",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "2ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Matemática"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-oficial-3em-2027-06-24",
+      "title": "Prova de História da Arte / Inglês — 3EM",
+      "category": "prova-3em",
+      "start": "2027-06-24",
+      "end": "2027-06-24",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "3ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "História da Arte",
+        "Inglês"
+      ],
+      "examReminder": true
+    },
+    {
       "id": "festa-junina-2027",
       "title": "Festa Junina",
       "category": "evento",
@@ -1232,6 +1778,92 @@
       "segments": [
         "Geral"
       ]
+    },
+    {
+      "id": "2027-2tri-substitutiva-2027-06-28",
+      "title": "Provas Substitutivas",
+      "category": "simulado",
+      "start": "2027-06-28",
+      "end": "2027-06-28",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "2º Trimestre de 2027 — 1ª sessão.\n\n1EM: Filosofia / Sociologia, Matemática, Geografia, Química, História.\n\n2EM: História, Física, História da Arte / Inglês, Biologia, Língua Portuguesa.\n\n3EM: Geografia, Química, Filosofia / Sociologia, Língua Portuguesa, Matemática.\n\nValor da prova substitutiva: R$ 120,00. Limite de 2 provas e 1 Simulado Sub sem justificativa.",
+      "segments": [
+        "1EM",
+        "2EM",
+        "3EM"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Filosofia / Sociologia",
+        "Matemática",
+        "Geografia",
+        "Química",
+        "História",
+        "Física",
+        "História da Arte",
+        "Inglês",
+        "Biologia",
+        "Língua Portuguesa"
+      ]
+    },
+    {
+      "id": "2027-2tri-oficial-1em-2027-06-29",
+      "title": "Prova de Língua Portuguesa — 1EM",
+      "category": "prova-1em",
+      "start": "2027-06-29",
+      "end": "2027-06-29",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "1ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Língua Portuguesa"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-oficial-2em-2027-06-30",
+      "title": "Prova de Filosofia / Sociologia — 2EM",
+      "category": "prova-2em",
+      "start": "2027-06-30",
+      "end": "2027-06-30",
+      "time": "07:00",
+      "endTime": "08:40",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "2ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Filosofia / Sociologia"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-oficial-3em-2027-06-30",
+      "title": "Prova de Biologia — 3EM",
+      "category": "prova-3em",
+      "start": "2027-06-30",
+      "end": "2027-06-30",
+      "time": "07:00",
+      "endTime": "08:40",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "3ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Biologia"
+      ],
+      "examReminder": true
     },
     {
       "id": "ferias-julho-2027",
@@ -1264,6 +1896,22 @@
       "publishedAt": "2026-12-15T19:42:11Z"
     },
     {
+      "id": "2027-2tri-sub-simulado-3em-2027-08-05",
+      "title": "Sub Simulado ENEM Bernoulli — 3EM",
+      "category": "simulado",
+      "start": "2027-08-05",
+      "end": "2027-08-05",
+      "time": "14:30",
+      "endTime": "19:30",
+      "location": "",
+      "description": "2º Trimestre de 2027.\n\nValor do simulado substitutivo: R$ 150,00. Limite de 2 provas e 1 Simulado Sub sem justificativa.",
+      "segments": [
+        "3EM"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": []
+    },
+    {
       "id": "retorno-professores-agosto-2027",
       "title": "Planejamento dos professores",
       "category": "reuniao",
@@ -1277,6 +1925,190 @@
       "endTime": "",
       "location": "",
       "publishedAt": "2026-12-15T19:42:11Z"
+    },
+    {
+      "id": "2027-2tri-oficial-1em-2027-08-10",
+      "title": "Prova de Biologia — 1EM",
+      "category": "prova-1em",
+      "start": "2027-08-10",
+      "end": "2027-08-10",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "1ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Biologia"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-oficial-2em-2027-08-11",
+      "title": "Prova de Química — 2EM",
+      "category": "prova-2em",
+      "start": "2027-08-11",
+      "end": "2027-08-11",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "2ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Química"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-oficial-3em-2027-08-12",
+      "title": "Prova de Física — 3EM",
+      "category": "prova-3em",
+      "start": "2027-08-12",
+      "end": "2027-08-12",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "3ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Física"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-oficial-1em-2027-08-17",
+      "title": "Prova de História da Arte / Inglês — 1EM",
+      "category": "prova-1em",
+      "start": "2027-08-17",
+      "end": "2027-08-17",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "1ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "História da Arte",
+        "Inglês"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-oficial-2em-2027-08-18",
+      "title": "Prova de Geografia — 2EM",
+      "category": "prova-2em",
+      "start": "2027-08-18",
+      "end": "2027-08-18",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "2ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Geografia"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-oficial-2em-2027-08-19",
+      "title": "Prova de Itinerários — Mais Matemática / Vida em Análise / Sustentabilidade — 2EM",
+      "category": "prova-2em",
+      "start": "2027-08-19",
+      "end": "2027-08-19",
+      "time": "11:50",
+      "endTime": "13:30",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027\nExatas: Mais Matemática / Vida em Análise\nHuman.: Mais Matemática / Sustentabilidade",
+      "segments": [
+        "2ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Itinerários Formativos",
+        "Mais Matemática",
+        "Vida em Análise",
+        "Sustentabilidade"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-oficial-3em-2027-08-19",
+      "title": "Prova de História — 3EM",
+      "category": "prova-3em",
+      "start": "2027-08-19",
+      "end": "2027-08-19",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "Prova Oficial — 2º Trimestre de 2027",
+      "segments": [
+        "3ª série do Ensino Médio"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "História"
+      ],
+      "examReminder": true
+    },
+    {
+      "id": "2027-2tri-substitutiva-2027-08-23",
+      "title": "Provas Substitutivas",
+      "category": "simulado",
+      "start": "2027-08-23",
+      "end": "2027-08-23",
+      "time": "14:30",
+      "endTime": "16:10",
+      "location": "",
+      "description": "2º Trimestre de 2027 — 2ª sessão.\n\n1EM: Física, Língua Portuguesa, História da Arte / Inglês, Biologia.\n\n2EM: Matemática, Filosofia / Sociologia, Química, Geografia, Itinerários.\n\n3EM: História da Arte / Inglês, Biologia, Física, História.\n\nValor da prova substitutiva: R$ 120,00. Limite de 2 provas e 1 Simulado Sub sem justificativa.",
+      "segments": [
+        "1EM",
+        "2EM",
+        "3EM"
+      ],
+      "notificationBatch": "provas-2tri-2027",
+      "subjects": [
+        "Física",
+        "Língua Portuguesa",
+        "História da Arte",
+        "Inglês",
+        "Biologia",
+        "Matemática",
+        "Filosofia / Sociologia",
+        "Química",
+        "Geografia",
+        "Itinerários Formativos",
+        "História"
+      ]
+    },
+    {
+      "id": "recuperacao-2tri-2027",
+      "title": "Recuperação — 2º Trimestre",
+      "category": "avaliacao",
+      "start": "2027-08-30",
+      "end": "2027-09-10",
+      "time": "",
+      "endTime": "",
+      "location": "",
+      "description": "Período geral de recuperação das três séries. A programação detalhada será publicada posteriormente.",
+      "segments": [
+        "1EM",
+        "2EM",
+        "3EM"
+      ],
+      "notificationBatch": "provas-2tri-2027"
     },
     {
       "id": "recesso-2027-09-06",
@@ -1305,6 +2137,40 @@
       "segments": [
         "Geral"
       ]
+    },
+    {
+      "id": "conselho-classe-2tri-2027",
+      "title": "Conselho de Classe — 2º Trimestre",
+      "category": "reuniao",
+      "start": "2027-09-15",
+      "end": "2027-09-15",
+      "time": "",
+      "endTime": "",
+      "location": "",
+      "description": "1ª, 2ª e 3ª séries. Horário não informado.",
+      "segments": [
+        "1EM",
+        "2EM",
+        "3EM"
+      ],
+      "notificationBatch": "provas-2tri-2027"
+    },
+    {
+      "id": "reuniao-pais-2tri-2027",
+      "title": "Reunião de Pais — 2º Trimestre",
+      "category": "reuniao",
+      "start": "2027-09-17",
+      "end": "2027-09-17",
+      "time": "",
+      "endTime": "",
+      "location": "",
+      "description": "1ª, 2ª e 3ª séries. Horário não informado.",
+      "segments": [
+        "1EM",
+        "2EM",
+        "3EM"
+      ],
+      "notificationBatch": "provas-2tri-2027"
     },
     {
       "id": "dia-professores-2027",
