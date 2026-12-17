@@ -231,6 +231,23 @@
       ]
     },
     {
+      "id": "reuniao-pais-janeiro-2027",
+      "title": "Reunião de Pais — Ensino Médio",
+      "category": "reuniao",
+      "start": "2027-01-26",
+      "end": "2027-01-26",
+      "time": "18:30",
+      "endTime": "",
+      "location": "",
+      "description": "",
+      "segments": [
+        "1EM",
+        "2EM",
+        "3EM"
+      ],
+      "publishedAt": "2026-12-17T15:34:28.908Z"
+    },
+    {
       "id": "carnaval-2027",
       "title": "Carnaval",
       "category": "feriado",
