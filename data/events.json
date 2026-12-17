@@ -20,6 +20,11 @@
       "#269d6a",
       "#e3f5ec"
     ],
+    "olimpiada": [
+      "Olimpíadas",
+      "#eab308",
+      "#fff4b3"
+    ],
     "prazo": [
       "Prazos",
       "#e4a14c",
@@ -720,7 +725,7 @@
     {
       "id": "olimpiada-canguru-matematica-2027",
       "title": "Olimpíada Canguru de Matemática",
-      "category": "evento",
+      "category": "olimpiada",
       "start": "2027-03-22",
       "end": "2027-03-22",
       "time": "",
