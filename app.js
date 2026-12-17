@@ -30,7 +30,7 @@ function compactExamLabel(e){
  const match=/^prova-([123])em$/.exec(e.category);
  if(!match)return null;
  const series=match[1]+'EM',title=e.title.replace(/\s*[—–-]\s*[123]EM\s*$/,'').trim();
- if(/^Simulado\b/i.test(title)){const p=title.match(/\bP[12]\b/i),edition=title.match(/Bernoulli\s+(\d+)\s*-/i);return {label:'Sim. '+(edition?edition[1]+' ':'')+(p?p[0].toUpperCase():''),series}}
+ if(/^Simulado\b/i.test(title)){const p=title.match(/\bP[12]\b/i),edition=title.match(/Bernoulli\s+(\d+|Extra)\s*-/i);return {label:'Sim. '+(edition?edition[1]+' ':'')+(p?p[0].toUpperCase():''),series}}
  if(/^Provas? Substitutiva/i.test(title)){return {label:'Sub',series}}
  const subject=title.replace(/^Prova de\s+/i,''),names={'Filosofia / Sociologia':'Filo/Soc','História da Arte / Inglês':'Arte/Ing','Geografia':'Geo.','Matemática':'Matem.','Língua Portuguesa':'Português'};
  return {label:subject.startsWith('Itinerários')?'Itinerário':names[subject]||subject,series}

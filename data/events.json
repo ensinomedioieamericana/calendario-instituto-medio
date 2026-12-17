@@ -1554,7 +1554,7 @@
     {
       "id": "2027-2tri-simulado-extra-3em-2027-06-12",
       "title": "Simulado ENEM Bernoulli Extra - P1 — 3EM",
-      "category": "simulado",
+      "category": "prova-3em",
       "start": "2027-06-12",
       "end": "2027-06-12",
       "time": "13:00",
@@ -1694,7 +1694,7 @@
     {
       "id": "2027-2tri-simulado-extra-3em-2027-06-19",
       "title": "Simulado ENEM Bernoulli Extra - P2 — 3EM",
-      "category": "simulado",
+      "category": "prova-3em",
       "start": "2027-06-19",
       "end": "2027-06-19",
       "time": "13:00",
