@@ -24,6 +24,7 @@ function setAllCategories(on){active=new Set(on?Object.keys(cats):[]);saveFilter
 function updateFilterActions(){const all=$('selectAll'),none=$('selectNone');if(all)all.disabled=active.size===Object.keys(cats).length;if(none)none.disabled=active.size===0}
 /* Modelo 2 responsivo: disciplina e série em todas as telas. */
 function compactExamLabel(e){
+ if(e.category==='simulado'&&/^Provas? Substitutiva/i.test(e.title))return {label:'Provas Substitutivas',series:e.segments.join(' ')};
  const match=/^prova-([123])em$/.exec(e.category);
  if(!match)return null;
  const series=match[1]+'EM',title=e.title.replace(/\s*[—–-]\s*[123]EM\s*$/,'').trim();
@@ -33,13 +34,14 @@ function compactExamLabel(e){
  return {label:subject.startsWith('Itinerários')?'Itinerário':names[subject]||subject,series}
 }
 function wideExamLabel(e,compact){
+ if(e.category==='simulado')return compact.label;
  const title=e.title.replace(/\s*[—–-]\s*[123]EM\s*$/,'').trim();
  if(/^Simulado\b/i.test(title))return compact.label.replace(/^Sim\./,'Simulado');
  if(/^Provas? Substitutiva/i.test(title))return 'Substitutivas';
  const subject=title.replace(/^Prova de\s+/i,'');
  return subject.startsWith('Itinerários')?'Itinerários':subject;
 }
-function setCalendarEventLabel(b,e){const compact=compactExamLabel(e);if(!compact)return;b.classList.add('exam-series');b.setAttribute('aria-label',e.title);const label=node('span',undefined,'exam-compact-label'),subject=node('span',undefined,'exam-subject-label');label.setAttribute('aria-hidden','true');subject.append(node('span',compact.label,'exam-short-name'),node('span',wideExamLabel(e,compact),'exam-wide-name'));label.append(subject,node('span',compact.series,'exam-grade-label'));b.replaceChildren(label)}
+function setCalendarEventLabel(b,e){const compact=compactExamLabel(e);if(!compact)return;b.classList.add('exam-series');if(e.category==='simulado')b.classList.add('extra-application');b.setAttribute('aria-label',e.category==='simulado'?e.title+' — '+compact.series:e.title);const label=node('span',undefined,'exam-compact-label'),subject=node('span',undefined,'exam-subject-label');label.setAttribute('aria-hidden','true');subject.append(node('span',compact.label,'exam-short-name'),node('span',wideExamLabel(e,compact),'exam-wide-name'));label.append(subject,node('span',compact.series,'exam-grade-label'));b.replaceChildren(label)}
 
 function outsideDisplayedMonth(d,anchor,mode){return mode==='month'&&(d.getMonth()!==anchor.getMonth()||d.getFullYear()!==anchor.getFullYear())}
 function render(){const today=todayKey(),ws=weekStart(date(today)),we=plus(ws,6),m=monthStart(anchor),start=mode==='month'?weekStart(m):weekStart(anchor),count=mode==='month'?Math.ceil((m.getDay()+new Date(m.getFullYear(),m.getMonth()+1,0).getDate())/7)*7:7,end=plus(start,count-1);const monthLabel=fmt(m,{month:'long',year:'numeric'}).replace(' de ',' ');$('period').textContent=mode==='month'?monthLabel:fmt(start,{day:'numeric',month:'short'})+' – '+fmt(end,{day:'numeric',month:'short',year:'numeric'});$('month').setAttribute('aria-pressed',mode==='month');$('week').setAttribute('aria-pressed',mode==='week');$('grid').classList.toggle('weekly',mode==='week');$('prev').disabled=!canMove(-1);$('next').disabled=!canMove(1);$('grid').replaceChildren();

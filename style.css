@@ -59,3 +59,9 @@
 
 /* Preenchimento da grade mensal: sem datas nem eventos de meses vizinhos. */
 .grid .day.month-padding{background:#f5f6f9;cursor:default;pointer-events:none}
+
+/* Aplicações extras: mantém o azul-petróleo da categoria e adapta a linha das três séries ao espaço disponível. */
+.grid .event.exam-series.extra-application,.grid .day.today .event.exam-series.extra-application{color:#031b25}
+.grid .day.past .event.exam-series.extra-application{color:#777c89}
+.grid .event.extra-application .exam-subject-label{hyphens:auto}
+.grid .event.extra-application .exam-grade-label{white-space:normal;overflow-wrap:normal;word-break:normal;text-wrap:balance}

@@ -31,7 +31,7 @@
       "#fff1dc"
     ],
     "simulado": [
-      "Simulados",
+      "Aplicações extras",
       "#0891b2",
       "#e0f5fa"
     ],
@@ -740,66 +740,31 @@
       "publishedAt": "2026-12-17T15:36:22.103Z"
     },
     {
-      "id": "2027-1tri-substitutiva-1em-2027-03-22",
-      "title": "Provas Substitutivas (1ª sessão) — 1EM",
-      "category": "prova-1em",
+      "id": "2027-1tri-substitutiva-2027-03-22",
+      "title": "Provas Substitutivas",
+      "category": "simulado",
       "start": "2027-03-22",
       "end": "2027-03-22",
       "time": "14:30",
       "endTime": "16:10",
       "location": "",
-      "description": "Disciplinas: Filosofia / Sociologia, Matemática, Geografia e Química.\n1º Trimestre de 2027.",
+      "description": "1º Trimestre de 2027 — 1ª sessão.\n\n1EM: Filosofia / Sociologia, Matemática, Geografia e Química.\n\n2EM: História, Física, História da Arte / Inglês e Biologia.\n\n3EM: Geografia, Química, Filosofia / Sociologia e Língua Portuguesa.",
       "segments": [
-        "1ª série do Ensino Médio"
+        "1EM",
+        "2EM",
+        "3EM"
       ],
       "notificationBatch": "provas-1tri-2027",
       "subjects": [
         "Filosofia / Sociologia",
         "Matemática",
         "Geografia",
-        "Química"
-      ]
-    },
-    {
-      "id": "2027-1tri-substitutiva-2em-2027-03-22",
-      "title": "Provas Substitutivas (1ª sessão) — 2EM",
-      "category": "prova-2em",
-      "start": "2027-03-22",
-      "end": "2027-03-22",
-      "time": "14:30",
-      "endTime": "16:10",
-      "location": "",
-      "description": "Disciplinas: História, Física, História da Arte / Inglês e Biologia.\n1º Trimestre de 2027.",
-      "segments": [
-        "2ª série do Ensino Médio"
-      ],
-      "notificationBatch": "provas-1tri-2027",
-      "subjects": [
+        "Química",
         "História",
         "Física",
         "História da Arte",
         "Inglês",
-        "Biologia"
-      ]
-    },
-    {
-      "id": "2027-1tri-substitutiva-3em-2027-03-22",
-      "title": "Provas Substitutivas (1ª sessão) — 3EM",
-      "category": "prova-3em",
-      "start": "2027-03-22",
-      "end": "2027-03-22",
-      "time": "14:30",
-      "endTime": "16:10",
-      "location": "",
-      "description": "Disciplinas: Geografia, Química, Filosofia / Sociologia e Língua Portuguesa.\n1º Trimestre de 2027.",
-      "segments": [
-        "3ª série do Ensino Médio"
-      ],
-      "notificationBatch": "provas-1tri-2027",
-      "subjects": [
-        "Geografia",
-        "Química",
-        "Filosofia / Sociologia",
+        "Biologia",
         "Língua Portuguesa"
       ]
     },
@@ -1084,17 +1049,19 @@
       ]
     },
     {
-      "id": "2027-1tri-substitutiva-1em-2027-04-19",
-      "title": "Provas Substitutivas (2ª sessão) — 1EM",
-      "category": "prova-1em",
+      "id": "2027-1tri-substitutiva-2027-04-19",
+      "title": "Provas Substitutivas",
+      "category": "simulado",
       "start": "2027-04-19",
       "end": "2027-04-19",
       "time": "14:30",
       "endTime": "16:10",
       "location": "",
-      "description": "Disciplinas: História, Física, Língua Portuguesa, História da Arte / Inglês e Biologia.\n1º Trimestre de 2027.",
+      "description": "1º Trimestre de 2027 — 2ª sessão.\n\n1EM: História, Física, Língua Portuguesa, História da Arte / Inglês e Biologia.\n\n2EM: Língua Portuguesa, Matemática, Filosofia / Sociologia, Química e Geografia.\n\n3EM: Matemática, História da Arte / Inglês, Biologia, Física e História.",
       "segments": [
-        "1ª série do Ensino Médio"
+        "1EM",
+        "2EM",
+        "3EM"
       ],
       "notificationBatch": "provas-1tri-2027",
       "subjects": [
@@ -1103,52 +1070,11 @@
         "Língua Portuguesa",
         "História da Arte",
         "Inglês",
-        "Biologia"
-      ]
-    },
-    {
-      "id": "2027-1tri-substitutiva-2em-2027-04-19",
-      "title": "Provas Substitutivas (2ª sessão) — 2EM",
-      "category": "prova-2em",
-      "start": "2027-04-19",
-      "end": "2027-04-19",
-      "time": "14:30",
-      "endTime": "16:10",
-      "location": "",
-      "description": "Disciplinas: Língua Portuguesa, Matemática, Filosofia / Sociologia, Química e Geografia.\n1º Trimestre de 2027.",
-      "segments": [
-        "2ª série do Ensino Médio"
-      ],
-      "notificationBatch": "provas-1tri-2027",
-      "subjects": [
-        "Língua Portuguesa",
+        "Biologia",
         "Matemática",
         "Filosofia / Sociologia",
         "Química",
         "Geografia"
-      ]
-    },
-    {
-      "id": "2027-1tri-substitutiva-3em-2027-04-19",
-      "title": "Provas Substitutivas (2ª sessão) — 3EM",
-      "category": "prova-3em",
-      "start": "2027-04-19",
-      "end": "2027-04-19",
-      "time": "14:30",
-      "endTime": "16:10",
-      "location": "",
-      "description": "Disciplinas: Matemática, História da Arte / Inglês, Biologia, Física e História.\n1º Trimestre de 2027.",
-      "segments": [
-        "3ª série do Ensino Médio"
-      ],
-      "notificationBatch": "provas-1tri-2027",
-      "subjects": [
-        "Matemática",
-        "História da Arte",
-        "Inglês",
-        "Biologia",
-        "Física",
-        "História"
       ]
     },
     {

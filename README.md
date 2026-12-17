@@ -11,7 +11,7 @@ Baixar PDF gera localmente uma lista cronológica por mês, semestre ou ano (op�
 
 
 ## Provas oficiais
-Categorias prova-1em, prova-2em e prova-3em incluem provas, simulados e substitutivas. examReminder:true habilita lembrete pessoal de provas oficiais: 11 dias antes, prazo 10 dias antes, dias corridos. O lembrete termina após a prova ou ao marcar envio/cancelar. Exportação .ics com alerta às 8h de Brasília. notificationBatch suprime notificações individuais de uma publicação em lote; comunicado popup:false aparece somente no sino. Eventos avulsos sem notificationBatch mantêm notificações automáticas.
+Categorias prova-1em, prova-2em e prova-3em incluem provas oficiais e simulados regulares. A categoria `simulado` (rótulo Aplicações extras) é reservada a simulados extras e provas substitutivas; o identificador existente preserva as preferências de filtro. Cadastre as substitutivas em um único evento por data/horário comum com `segments` contendo as séries (ex.: 1EM, 2EM, 3EM), `description` com as disciplinas separadas por série e `subjects` com a união das disciplinas para manter o filtro. examReminder:true habilita lembrete pessoal de provas oficiais: 11 dias antes, prazo 10 dias antes, dias corridos. O lembrete termina após a prova ou ao marcar envio/cancelar. Exportação .ics com alerta às 8h de Brasília. notificationBatch suprime notificações individuais de uma publicação em lote; comunicado popup:false aparece somente no sino. Eventos avulsos sem notificationBatch mantêm notificações automáticas.
 
 
 ## Filtros por disciplina
