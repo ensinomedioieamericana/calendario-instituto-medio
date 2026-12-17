@@ -718,6 +718,23 @@
       ]
     },
     {
+      "id": "olimpiada-canguru-matematica-2027",
+      "title": "Olimpíada Canguru de Matemática",
+      "category": "evento",
+      "start": "2027-03-22",
+      "end": "2027-03-22",
+      "time": "",
+      "endTime": "",
+      "location": "",
+      "description": "Período da Manhã, para todos os alunos",
+      "segments": [
+        "1EM",
+        "2EM",
+        "3EM"
+      ],
+      "publishedAt": "2026-12-17T15:36:22.103Z"
+    },
+    {
       "id": "2027-1tri-substitutiva-1em-2027-03-22",
       "title": "Provas Substitutivas (1ª sessão) — 1EM",
       "category": "prova-1em",
